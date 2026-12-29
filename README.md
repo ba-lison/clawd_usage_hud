@@ -1,16 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-grafite.svg">
-  <img src="assets/hero-papel.svg" alt="Clawd-Usage-HUD · O uso da sessão do Claude Code numa faixa acima do prompt" width="100%">
+  <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/capa-celular-escuro.png">
+  <source media="(max-width: 599px)" srcset="assets/readme/capa-celular-claro.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/capa-escuro.png">
+  <img src="assets/readme/capa-claro.png" alt="Clawd-Usage-HUD · Veja o uso acima da mensagem. Três barras de uso aparecem acima do campo onde a pessoa escreve." width="1280">
 </picture>
 
 <h1 align="center">Clawd-Usage-HUD</h1>
 
-<p align="center">Saiba quanto ainda resta da janela de 5 horas, da semana e do contexto do Claude Code sem sair da conversa, e veja o que a sessão está fazendo enquanto você espera.</p>
+<p align="center">Consulte os limites de uso e a atividade da sessão sem sair da conversa no Claude Code.</p>
 
 <p align="center">
-  <img alt="versão: 0.1.1" src="https://img.shields.io/badge/vers%C3%A3o-0.1.1-4C6972?style=flat-square&amp;labelColor=202725">
-  <img alt="funciona em: desktop, VS Code e terminal" src="https://img.shields.io/badge/funciona%20em-desktop%20%C2%B7%20VS%20Code%20%C2%B7%20terminal-5C6554?style=flat-square&amp;labelColor=202725">
-  <a href="LICENSE"><img alt="licença: proprietária" src="https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-5C6554?style=flat-square&amp;labelColor=202725"></a>
+  <img alt="versão: 0.1.1" src="https://img.shields.io/badge/vers%C3%A3o-0.1.1-2347B0?style=flat-square">
+  <img alt="funciona em: desktop, VS Code e terminal" src="https://img.shields.io/badge/funciona%20em-desktop%20%C2%B7%20VS%20Code%20%C2%B7%20terminal-525A68?style=flat-square">
+  <a href="LICENSE"><img alt="licença: proprietária" src="https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-525A68?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -23,7 +25,7 @@
 
 ## Sobre o projeto
 
-Quem usa o Claude Code o dia inteiro costuma descobrir o limite tarde demais. A janela de 5 horas acaba no meio de uma tarefa, o contexto enche sem aviso e o cache esfria enquanto você foi buscar um café. O Clawd-Usage-HUD é um mod que coloca esses números numa faixa logo acima da caixa de mensagem, no app desktop, no VS Code e no terminal.
+O Clawd-Usage-HUD mostra o uso da janela de cinco horas, da semana e do contexto em uma faixa acima do campo de mensagem do Claude Code. A faixa aparece no app desktop, no VS Code e no terminal.
 
 Ao lado das barras fica o Rei Clawd, um personagem em pixel art que muda de pose conforme o que a sessão está fazendo. Bate o olho e você já sabe se o Claude está lendo arquivos, rodando um comando, distribuindo trabalho para subagentes ou parado esperando a sua resposta.
 
@@ -142,8 +144,8 @@ Software proprietário da **BALISON**. Todos os direitos reservados; uso, cópia
 <p align="center">
   <a href="https://github.com/ba-lison">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/assinatura-grafite.svg">
-      <img src="assets/assinatura-papel.svg" alt="Alison · BALISON" width="280" height="28">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/assinatura-escuro.svg">
+      <img src="assets/readme/assinatura-claro.svg" alt="Alison · BALISON" width="110">
     </picture>
   </a>
   <br>
